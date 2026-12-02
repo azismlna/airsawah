@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Monitoring Air Sawah",
+    "slug": "water-level-monitor",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "water-level-monitor",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.prototype.waterlevelmonitor",
+      "adaptiveIcon": {
+        "backgroundColor": "#28784C"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-asset",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
